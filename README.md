@@ -1,39 +1,28 @@
-# 🏠 SLASLANDERJD | Home Appliances & Electronics
+# SLASLANDERJD | Home Appliances & Electronics
 
-### Smart Living. Modern Comfort.
+**Smart Living. Modern Comfort.**
 
-Welcome to **SLASLANDERJD**, a modern home appliances and electronics brand dedicated to bringing innovation, convenience, and comfort into everyday living.
+A premium demonstration storefront for SLASLANDERJD featuring a curated home appliance collection.
 
-Our company focuses on refrigerators, washing machines, kitchen appliances, air conditioning systems, and innovative household solutions designed to make modern homes more efficient, comfortable, and functional.
+## Features
 
----
+- Elegant, responsive home appliance website
+- 8 illustrated products across Kitchen, Laundry, Essentials, and Climate
+- Category filters, functional demonstration shopping bag, and quantity controls
+- Original SVG product illustrations and hero graphics stored locally
+- Accessible navigation and responsive mobile layout
+- Designed to deploy as a static site on GitHub Pages
 
-## 🌟 About Us
+## Publication
 
-At **SLASLANDERJD**, we believe that modern technology should make everyday life easier, more convenient, and more enjoyable.
+1. Open the `slaslanderjd.github.io` repository on GitHub.
+2. Upload `index.html`, the `assets` folder, and optionally this README to the repository root.
+3. Go to **Settings > Pages**.
+4. Select **Deploy from a branch**, branch `main`, folder `/ (root)`.
+5. Your site should be accessible at `https://slaslanderjd.github.io/` once GitHub Pages finishes deployment.
 
-Our brand specializes in home appliances and household electronics that combine modern design, practical functionality, and innovative technology.
+## Demo notice
 
-Whether you're upgrading your kitchen, renovating your home, improving your laundry space, or exploring smart household solutions, SLASLANDERJD aims to offer products that complement your lifestyle.
+All listed products, specifications, prices, and promotions are **illustrative**; there is no real inventory, checkout, payment processing, fulfillment, or business support channel. Replace them with actual verified business information before use as a commercial store.
 
-**Innovative Technology. Reliable Performance. Everyday Comfort.**
-
-## 🛍️ Our Products & Collections
-
-### ❄️ Refrigerators & Freezers
-Explore modern refrigerators, freezers, French-door models, and energy-efficient refrigeration solutions designed for everyday convenience.
-
-### 🧺 Washing Machines & Dryers
-Discover front-load washers, top-load washing machines, dryers, and laundry appliances designed for efficiency and performance.
-
-### 🍳 Kitchen Appliances
-Explore electric ranges, ovens, microwaves, dishwashers, and modern cooking appliances for contemporary kitchens.
-
-### 🌬️ Air Conditioning & Climate Control
-Discover air conditioners, portable cooling systems, fans, and household climate control solutions.
-
-### ☕ Small Kitchen Appliances
-Find coffee makers, blenders, air fryers, food processors, electric kettles, and convenient kitchen essentials.
-
-### 🏡 Smart Home Essentials
-Explore innovative household electronics, modern home technology, and accessories that help create
+The font is loaded from Google Fonts when connected to the internet; fallback system fonts work offline.
